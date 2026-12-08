@@ -1,7 +1,7 @@
 // Validate index.json against the rules in the README. `bun check.ts` prints "ok" or the problems and exits 1.
 const NAME = /^[a-z0-9][a-z0-9-]{0,63}$/;
 const REPO = /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/;
-const PROVIDES = new Set(['page', 'menu', 'mcp', 'api', 'cli', 'server', 'embedder']);
+const PROVIDES = new Set(['page', 'menu', 'mcp', 'api', 'cli', 'server', 'embedder', 'vector']);
 
 const index = JSON.parse(await Bun.file(new URL('./index.json', import.meta.url)).text()) as { version?: unknown; plugins?: unknown };
 const problems: string[] = [];

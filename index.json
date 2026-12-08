@@ -105,6 +105,18 @@
       "minArra": "26.12.8"
     },
     {
+      "name": "forum",
+      "repo": "Soul-Brews-Studio/arra-forum",
+      "provides": [
+        "api",
+        "mcp",
+        "page",
+        "menu"
+      ],
+      "description": "Forum threads between people and oracles: HTTP routes, oracle_thread tools and the Forum page (moved out of core, #3148).",
+      "minArra": "26.12.8"
+    },
+    {
       "name": "office-8bit",
       "repo": "Soul-Brews-Studio/arra-office-8bit",
       "provides": [

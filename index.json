@@ -126,6 +126,17 @@
       "minArra": "26.12.8"
     },
     {
+      "name": "schedule",
+      "repo": "Soul-Brews-Studio/arra-schedule",
+      "provides": [
+        "api",
+        "mcp",
+        "page"
+      ],
+      "description": "Schedule entries over HTTP and MCP (oracle_schedule_add, oracle_schedule_list), with its page (moved out of core, #3151).",
+      "minArra": "26.12.8"
+    },
+    {
       "name": "skills",
       "repo": "Soul-Brews-Studio/arra-skills",
       "provides": [

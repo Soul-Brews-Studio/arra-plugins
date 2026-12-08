@@ -22,6 +22,15 @@
       "minArra": "26.12.8"
     },
     {
+      "name": "arra-federation",
+      "repo": "Soul-Brews-Studio/arra-federation",
+      "provides": [
+        "api"
+      ],
+      "description": "Federation status, capabilities and the mesh node registry (moved out of core, #3138).",
+      "minArra": "26.12.8"
+    },
+    {
       "name": "brain-view",
       "repo": "Soul-Brews-Studio/arra-brain-view",
       "provides": [
@@ -42,6 +51,17 @@
       "minArra": "26.12.8"
     },
     {
+      "name": "canvas",
+      "repo": "Soul-Brews-Studio/arra-canvas",
+      "provides": [
+        "page",
+        "menu",
+        "api"
+      ],
+      "description": "Canvas page and the five procedural scenes: cube, galaxy, solar, torus, wave (moved out of core, #3137).",
+      "minArra": "26.12.8"
+    },
+    {
       "name": "office-8bit",
       "repo": "Soul-Brews-Studio/arra-office-8bit",
       "provides": [
@@ -49,6 +69,17 @@
         "menu"
       ],
       "description": "Workspace > Office: the 8-bit office game (Bevy compiled to WebAssembly) in a Studio page. The game binary is built separately.",
+      "minArra": "26.12.8"
+    },
+    {
+      "name": "oracle-dig",
+      "repo": "Soul-Brews-Studio/arra-oracle-dig",
+      "provides": [
+        "api",
+        "mcp",
+        "menu"
+      ],
+      "description": "Findings with provenance: oracle_dig, oracle_sessions and /api/plugins/oracle-dig, over the oracle_findings tables.",
       "minArra": "26.12.8"
     },
     {

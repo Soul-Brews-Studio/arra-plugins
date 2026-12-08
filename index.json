@@ -83,6 +83,17 @@
       "minArra": "26.12.8"
     },
     {
+      "name": "export",
+      "repo": "Soul-Brews-Studio/arra-export",
+      "provides": [
+        "api",
+        "menu",
+        "page"
+      ],
+      "description": "Export documents, tables and vectors as jobs, with import and the Export page (moved out of core, #3146).",
+      "minArra": "26.12.8"
+    },
+    {
       "name": "feed",
       "repo": "Soul-Brews-Studio/arra-feed",
       "provides": [

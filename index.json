@@ -128,6 +128,15 @@
       "minArra": "26.12.8"
     },
     {
+      "name": "hub",
+      "repo": "Soul-Brews-Studio/arra-hub",
+      "provides": [
+        "api"
+      ],
+      "description": "The federation door: join, share, vault, search and snapshots for nodes on a private network (moved out of core, #3140). A hub must install it.",
+      "minArra": "26.12.8"
+    },
+    {
       "name": "office-8bit",
       "repo": "Soul-Brews-Studio/arra-office-8bit",
       "provides": [

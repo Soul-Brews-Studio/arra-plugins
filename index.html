@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>arra-plugins</title>
+<meta name="color-scheme" content="dark light">
+<style>body{font:15px/1.5 system-ui,sans-serif;max-width:46rem;margin:3rem auto;padding:0 1rem}code{font-size:13px}li{margin:.4rem 0}</style>
+<h1>arra-plugins</h1>
+<p>The plugin index for <a href="https://github.com/Soul-Brews-Studio/arra-oracle-v3">arra-oracle</a>. Machines read <a href="index.json"><code>index.json</code></a>.</p>
+<ul id="list"><li>Loading…</li></ul>
+<script>
+fetch('index.json').then(r => r.json()).then(({ plugins }) => {
+  const list = document.getElementById('list');
+  list.replaceChildren(...plugins.map(p => {
+    const li = document.createElement('li');
+    const a = Object.assign(document.createElement('a'), { href: `https://github.com/${p.repo}`, textContent: p.name });
+    li.append(a, ` — ${p.description} `, Object.assign(document.createElement('code'), { textContent: `arra plugin install ${p.repo}` }));
+    return li;
+  }));
+});
+</script>

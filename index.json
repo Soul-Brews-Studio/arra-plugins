@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "name": "brain-view",
+      "repo": "Soul-Brews-Studio/arra-brain-view",
+      "provides": ["page", "menu"],
+      "description": "Memory > Brain: every learned file as a glowing point, linked by shared concepts, with a time machine that replays how the memory grew.",
+      "minArra": "26.12.8"
+    },
+    {
+      "name": "brain-wasm",
+      "repo": "Soul-Brews-Studio/arra-brain-wasm",
+      "provides": ["page", "menu"],
+      "description": "Memory > Brain WASM: the Brain with its numbers in WebAssembly, built twice (Rust and Zig), same picture byte for byte. Needs brain-view.",
+      "minArra": "26.12.8"
+    },
+    {
+      "name": "office-8bit",
+      "repo": "Soul-Brews-Studio/arra-office-8bit",
+      "provides": ["page", "menu"],
+      "description": "Workspace > Office: the 8-bit office game (Bevy compiled to WebAssembly) in a Studio page. The game binary is built separately.",
+      "minArra": "26.12.8"
+    }
+  ]
+}

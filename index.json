@@ -149,6 +149,18 @@
       "minArra": "26.12.8"
     },
     {
+      "name": "sessions",
+      "repo": "Soul-Brews-Studio/arra-sessions",
+      "provides": [
+        "api",
+        "mcp",
+        "menu",
+        "page"
+      ],
+      "description": "History > Sessions: search and read the recorded Claude and Codex sessions of this machine, see which have a summary, and write one back (moved out of core, #3142).",
+      "minArra": "26.12.8"
+    },
+    {
       "name": "skills",
       "repo": "Soul-Brews-Studio/arra-skills",
       "provides": [

@@ -28,7 +28,7 @@ A private fleet can point arra at its own file: `ORACLE_PLUGIN_INDEX=https://exa
   "version": 1,
   "plugins": [
     { "name": "brain-view", "repo": "Soul-Brews-Studio/arra-brain-view", "provides": ["page", "menu"],
-      "description": "One or two sentences.", "minArra": "26.12.8" }
+      "description": "One or two sentences.", "minArra": "26.12.8", "depends": ["viz-data"] }
   ]
 }
 ```
@@ -40,9 +40,15 @@ A private fleet can point arra at its own file: `ORACLE_PLUGIN_INDEX=https://exa
 | `provides` | what it adds: `page`, `menu`, `mcp`, `api`, `cli`, `server`, `embedder` |
 | `description` | plain text, at most 500 characters |
 | `minArra` | the oldest arra version it was tested on (optional) |
+| `depends` | the plugins it needs (optional): names, or `{ "name": "range" }`, or a mix, like `depends` in `plugin.json`. A name is another entry of this file or a core plugin (`viz-data`, `knowledge`, `search`, `dashboard`, `admin`, `pulse`, `hub`, `oracle-dig`); never itself, never a cycle. A range is `>=26.12.8`, `^26.12.0`, `26.12.x` or `*` |
 
-An entry is a pointer, never a manifest. arra reads these five fields and nothing else; installing clones the repo and
+An entry is a pointer, never a manifest. arra reads these fields and nothing else; installing clones the repo and
 checks its own `plugin.json`. A plugin starts off until you turn it on.
+
+Installing a plugin installs the plugins it `depends` on that are not installed yet, found by name in the indexes arra
+reads (this one first), and says which it added. A dependency in no index, outside its version range, or a cycle refuses
+the whole install. Keep `depends` here the same as in the plugin's own `plugin.json`: arra plans the install from this
+file, then checks each cloned `plugin.json`.
 
 ## Add a plugin
 
@@ -52,7 +58,7 @@ checks its own `plugin.json`. A plugin starts off until you turn it on.
 
 ## Notes
 
-- `check.ts` enforces the rules in the table and fails on a duplicate name. CI runs it on every pull request.
+- `check.ts` enforces the rules in the table and fails on a duplicate name, a `depends` that names nothing known, itself or a cycle. CI runs it on every pull request.
 - Removing a plugin from the index does not uninstall it anywhere; it only stops it being offered.
 
 ## Development

@@ -31,6 +31,15 @@
       "minArra": "26.12.8"
     },
     {
+      "name": "arra-watcher",
+      "repo": "Soul-Brews-Studio/arra-watcher",
+      "provides": [
+        "api"
+      ],
+      "description": "Watches the learn folder and hands new files to core for indexing. Off until started (moved out of core, #3145).",
+      "minArra": "26.12.8"
+    },
+    {
       "name": "brain-view",
       "repo": "Soul-Brews-Studio/arra-brain-view",
       "provides": [
@@ -59,6 +68,17 @@
         "api"
       ],
       "description": "Canvas page and the five procedural scenes: cube, galaxy, solar, torus, wave (moved out of core, #3137).",
+      "minArra": "26.12.8"
+    },
+    {
+      "name": "fleet-log",
+      "repo": "Soul-Brews-Studio/arra-fleet-log",
+      "provides": [
+        "api",
+        "page",
+        "menu"
+      ],
+      "description": "The fleet log: one timeline of every channel, with search, threads and its Studio page (moved out of core, #3147).",
       "minArra": "26.12.8"
     },
     {

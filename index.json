@@ -173,6 +173,15 @@
       "minArra": "26.12.8"
     },
     {
+      "name": "indexer-daemon",
+      "repo": "Soul-Brews-Studio/arra-indexer-daemon",
+      "provides": [
+        "api"
+      ],
+      "description": "The indexing worker: embeds queued documents in-process. Claims nothing unless config claim is true (moved out of core, #3141).",
+      "minArra": "26.12.8"
+    },
+    {
       "name": "memory-tiers",
       "repo": "Soul-Brews-Studio/arra-memory-tiers",
       "provides": [

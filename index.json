@@ -52,6 +52,18 @@
       "minArra": "26.12.8"
     },
     {
+      "name": "skills",
+      "repo": "Soul-Brews-Studio/arra-skills",
+      "provides": [
+        "mcp",
+        "page",
+        "menu",
+        "api"
+      ],
+      "description": "Workspace > Skills: serve the agent skill shelf live from disk over MCP (oracle_skills) and HTTP, search it in Thai or English, read any file, and add or register skills.",
+      "minArra": "26.12.8"
+    },
+    {
       "name": "time-travel",
       "repo": "Soul-Brews-Studio/arra-time-travel",
       "provides": [

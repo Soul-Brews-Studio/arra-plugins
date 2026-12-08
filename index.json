@@ -37,7 +37,7 @@
         "api",
         "mcp"
       ],
-      "description": "Pairing for oracles outside the tailnet: a signal server and a Cloudflare quick tunnel that exist only while a pairing code is waiting, then close.",
+      "description": "Pairing for oracles outside the tailnet: a signal server and a Cloudflare quick tunnel that exist only while a pairing code is waiting, then close. Paired oracles then call each other's interface tools over plain MCP (oracle_peer_tools, oracle_peer_call).",
       "minArra": "26.12.8"
     },
     {

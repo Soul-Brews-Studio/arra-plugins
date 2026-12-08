@@ -31,6 +31,42 @@
       "minArra": "26.12.8"
     },
     {
+      "name": "arra-vector-chroma",
+      "repo": "Soul-Brews-Studio/arra-vector-chroma",
+      "provides": [
+        "vector"
+      ],
+      "description": "Vector engine: Chroma over MCP (moved out of core, #3143).",
+      "minArra": "26.12.8"
+    },
+    {
+      "name": "arra-vector-cloudflare",
+      "repo": "Soul-Brews-Studio/arra-vector-cloudflare",
+      "provides": [
+        "vector"
+      ],
+      "description": "Vector engine: Cloudflare Vectorize (moved out of core, #3143). The token comes from the plugin's own env.",
+      "minArra": "26.12.8"
+    },
+    {
+      "name": "arra-vector-qdrant",
+      "repo": "Soul-Brews-Studio/arra-vector-qdrant",
+      "provides": [
+        "vector"
+      ],
+      "description": "Vector engine: Qdrant (moved out of core, #3143). The API key comes from the plugin's own env.",
+      "minArra": "26.12.8"
+    },
+    {
+      "name": "arra-vector-turbovec",
+      "repo": "Soul-Brews-Studio/arra-vector-turbovec",
+      "provides": [
+        "vector"
+      ],
+      "description": "Vector engine: TurboVec, pointing at the TurboVec service (moved out of core, #3143).",
+      "minArra": "26.12.8"
+    },
+    {
       "name": "arra-watcher",
       "repo": "Soul-Brews-Studio/arra-watcher",
       "provides": [
@@ -134,6 +170,16 @@
         "api"
       ],
       "description": "The federation door: join, share, vault, search and snapshots for nodes on a private network (moved out of core, #3140). A hub must install it.",
+      "minArra": "26.12.8"
+    },
+    {
+      "name": "memory-tiers",
+      "repo": "Soul-Brews-Studio/arra-memory-tiers",
+      "provides": [
+        "api",
+        "page"
+      ],
+      "description": "Memory tiers: save, search, fan-out, review and the sleep-time consolidation worker (moved out of core, #3149).",
       "minArra": "26.12.8"
     },
     {

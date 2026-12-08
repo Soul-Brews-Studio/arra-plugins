@@ -83,6 +83,17 @@
       "minArra": "26.12.8"
     },
     {
+      "name": "feed",
+      "repo": "Soul-Brews-Studio/arra-feed",
+      "provides": [
+        "api",
+        "menu",
+        "page"
+      ],
+      "description": "The activity feed: feed.log plus maw-js events, with its page (moved out of core, #3139).",
+      "minArra": "26.12.8"
+    },
+    {
       "name": "fleet-log",
       "repo": "Soul-Brews-Studio/arra-fleet-log",
       "provides": [

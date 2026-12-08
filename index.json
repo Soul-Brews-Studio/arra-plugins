@@ -40,6 +40,18 @@
       "minArra": "26.12.8"
     },
     {
+      "name": "ask",
+      "repo": "Soul-Brews-Studio/arra-ask",
+      "provides": [
+        "api",
+        "mcp",
+        "menu",
+        "page"
+      ],
+      "description": "Ask the oracle a question and get a cited answer over hybrid search: POST /api/ask, the oracle_ask MCP tool and the Ask page. An LLM writes the answer when ORACLE_ASK_LLM_URL is set; otherwise it is extractive.",
+      "minArra": "26.12.8"
+    },
+    {
       "name": "brain-view",
       "repo": "Soul-Brews-Studio/arra-brain-view",
       "provides": [

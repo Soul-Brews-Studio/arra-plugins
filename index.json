@@ -170,6 +170,16 @@
       ],
       "description": "Memory > Time: search the memory, see when things happened on a day-by-day timeline, step or play through the days (with sound) and read what arrived.",
       "minArra": "26.12.8"
+    },
+    {
+      "name": "views",
+      "repo": "Soul-Brews-Studio/arra-views",
+      "provides": [
+        "page",
+        "menu"
+      ],
+      "description": "The four map views: Map, Planets, Map 3D and Graph 3D (moved out of core, #3144).",
+      "minArra": "26.12.8"
     }
   ]
 }
